@@ -547,7 +547,7 @@ def main():
         torchvision.disable_beta_transforms_warning()  # Disable warnings for torchvision beta features
         config = ModelConfig()  # Create model configuration
         model = DiffusionCleaner(config)  # Initialize the model with config
-        # model.train()  # Train the model
+        model.train()  # Train the model
         model.test(num_samples=4)  # Test the model with 4 samples
     except Exception as e:
         logger.error(f"Error during execution: {str(e)}")
